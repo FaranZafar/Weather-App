@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #0f172a;
+}
+.container{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 350px;
+    text-align: center;
+
+}
+.search{
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+input{
+  flex: 1;
+  padding: 12px;
+}
+button{
+    padding: 12px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+.weather{
+    margin-top: 20px;
+    line-height: 2;
+}
